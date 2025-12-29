@@ -1,0 +1,363 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<title>Mulher Cheirosa Perfumes</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<!-- FAVICON -->
+<link rel="icon" type="image/png" sizes="32x32" href="IMAGENS/favicon.png">
+<link rel="icon" type="image/png" sizes="16x16" href="IMAGENS/favicon.png">
+<link rel="apple-touch-icon" href="IMAGENS/favicon.png">
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: #fff0f6;
+    color: #4a2c3a;
+}
+
+/* HEADER */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    background: #f8c1d9;
+    flex-wrap: wrap;
+}
+
+header h1 {
+    margin: 0;
+    font-size: 26px;
+}
+
+.top-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.top-links a {
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px 16px;
+    border-radius: 25px;
+    white-space: nowrap;
+    transition: transform 0.2s ease;
+}
+
+.top-links a:hover {
+    transform: scale(1.05);
+}
+
+.whatsapp {
+    background: #25D366;
+    color: white;
+}
+
+.instagram {
+    background: #c2185b;
+    color: white;
+}
+
+/* HERO */
+.hero {
+    text-align: center;
+    padding: 70px 20px;
+    background: linear-gradient(to bottom, #f8c1d9, #fff0f6);
+}
+
+.hero h2 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+/* SEÇÕES */
+.secao {
+    padding: 60px 20px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.secao h3 {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 40px;
+}
+
+/* CATALOGO */
+.catalogo {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 30px;
+}
+
+.produto {
+    background: white;
+    border-radius: 22px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.produto:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+
+.produto img {
+    width: 100%;
+    height: 260px;
+    object-fit: contain;
+}
+
+.produto h4 {
+    margin: 15px 0 8px;
+    font-size: 18px;
+}
+
+.produto p {
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.produto a {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 26px;
+    background: #c2185b;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: bold;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.produto a:hover {
+    background: #a3154c;
+    transform: scale(1.05);
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #f8c1d9;
+    margin-top: 60px;
+    font-size: 14px;
+}
+
+/* MEDIA QUERIES - RESPONSIVO */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 24px;
+        width: 100%;
+        text-align: center;
+    }
+    
+    .top-links {
+        justify-content: center;
+        margin-top: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .top-links {
+        flex-direction: column;
+        align-items: center;
+        margin-top: 10px;
+    }
+
+    .top-links a {
+        width: 80%;
+        text-align: center;
+        padding: 12px 0;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>Mulher Cheirosa Perfumes</h1>
+<div class="top-links">
+    <a class="instagram" href="https://www.instagram.com/mulhercheirosaperfumes" target="_blank">Instagram</a>
+    <a class="whatsapp" href="https://wa.me/5519988730837" target="_blank">Wpp: Laura</a>
+</div>
+</header>
+
+<section class="hero">
+<h2>Perfumes Árabes Originais</h2>
+<p>Luxo, intensidade e fragrâncias marcantes para cada personalidade.</p>
+<img src="IMAGENS/logo-mulher-cheirosa.png" alt="Mulher Cheirosa">
+</section>
+
+<!-- PERFUMES FEMININOS -->
+<section class="secao">
+<h3>Perfumes Femininos</h3>
+<div class="catalogo">
+
+<div class="produto">
+<img src="IMAGENS/lavie.jpg">
+<h4>La Vie Est Belle</h4>
+<p>Doce sofisticado com baunilha e íris. Feminilidade elegante e marcante.</p>
+<a href="https://wa.me/5519988730837">Comprar</a>
+</div>
+
+<div class="produto">
+<img src="IMAGENS/coco.jpg">
+<h4>Coco Mademoiselle</h4>
+<p>Cítrico floral refinado, moderno e extremamente feminino.</p>
+<a href="https://wa.me/5519988730837">Comprar</a>
+</div>
+
+<div class="produto">
+<img src="IMAGENS/maktube.jpg">
+<h4>Maktub La Vie</h4>
+<p>Doce envolvente com toque oriental e elegante.</p>
+<a href="https://wa.me/5519988730837">Comprar</a>
+</div>
+
+<div class="produto">
+<img src="IMAGENS/shagaf.jpg">
+<h4>Shagaf At Ward</h4>
+<p>Floral intenso com rosa árabe e fundo adocicado.</p>
+<a href="https://wa.me/5519988730837">Comprar</a>
+</div>
+
+<div class="produto">
+<img src="IMAGENS/qandeel.jpg">
+<h4>Qandeel</h4>
+<p>Perfume quente, doce e sedutor com notas orientais.</p>
+<a href="https://wa.me/5519988730837">Comprar</a>
+</div>
+
+<div class="produto">
+<img src="IMAGENS/ajwad.jpg">
+<h4>Ajwad</h4>
+<p>Doce frutado com toque amadeirado sofisticado.</p>
+<a href="https://wa.me/5519988730837">Comprar</a>
+</div>
+
+<div class="produto">
+<img src="IMAGENS/sabah.jpg">
+<h4>Sabah Al Ward</h4>
+<p>Rosa cremosa com fundo adocicado e elegante.</p>
+<a href="https://wa.me/5519988730837">Comprar</a>
+</div>
+
+<div class="produto">
+<img src="IMAGENS/trophy.jpg">
+<h4>Winners Trophy</h4>
+<p>Perfume feminino intenso, marcante e sofisticado.</p>
+<a href="https://wa.me/5519988730837">Comprar</a>
+</div>
+
+<div class="produto">
+<img src="IMAGENS/ameerati.jpg">
+<h4>Ameerati</h4>
+<p>Doce oriental suave, confortável e elegante.</p>
+<a href="https://wa.me/5519988730837">Comprar</a>
+</div>
+
+<div class="produto">
+<img src="IMAGENS/Al Noble.jpg">
+<h4>Al Noble</h4>
+<p>Floral oriental refinado com presença marcante.</p>
+<a href="https://wa.me/5519988730837">Comprar</a>
+</div>
+
+<div class="produto">
+<img src="IMAGENS/Reyna.jpg">
+<h4>Reyna</h4>
+<p>Doce moderno com toque frutado e feminino.</p>
+<a href="https://wa.me/5519988730837">Comprar</a>
+</div>
+
+<div class="produto">
+<img src="IMAGENS/Rayhaan.jpg">
+<h4>Rayhaan</h4>
+<p>Perfume delicado, elegante e sofisticado.</p>
+<a href="https://wa.me/5519988730837">Comprar</a>
+</div>
+
+<div class="produto">
+<img src="IMAGENS/Club De Nuit Woman.jpg">
+<h4>Yara Moi – Lattafa</h4>
+<p>Doce, cremoso e marcante.</p>
+<a href="https://wa.me/5519988730837">Comprar</a>
+</div>
+
+<div class="produto">
+<img src="IMAGENS/Layaa.jpg">
+<h4>Layaan – Lattafa</h4>
+<p>Floral oriental delicado, feminino e envolvente.</p>
+<a href="https://wa.me/5519988730837">Comprar</a>
+</div>
+
+<div class="produto">
+<img src="IMAGENS/khamrah.jpg">
+<h4>Khamrah – Lattafa</h4>
+<p>Doce intenso, luxuoso e extremamente marcante.</p>
+<a href="https://wa.me/5519988730837">Comprar</a>
+</div>
+
+</div>
+</section>
+
+<!-- PERFUMES MASCULINOS -->
+<section class="secao">
+<h3>Perfumes Masculinos</h3>
+<div class="catalogo">
+
+<div class="produto">
+<img src="IMAGENS/fakhar-gold.jpg">
+<h4>Fakhar Gold</h4>
+<p>Elegante, doce amadeirado e sofisticado.</p>
+<a href="https://wa.me/5519988730837">Comprar</a>
+</div>
+
+<div class="produto">
+<img src="IMAGENS/Qaed Al Fursan.jpg">
+<h4>Qaed Al Fursan</h4>
+<p>Abacaxi marcante com fundo amadeirado.</p>
+<a href="https://wa.me/5519988730837">Comprar</a>
+</div>
+
+<div class="produto">
+<img src="IMAGENS/fakhar-man.jpg">
+<h4>Fakhar Man</h4>
+<p>Amadeirado aromático moderno e intenso.</p>
+<a href="https://wa.me/5519988730837">Comprar</a>
+</div>
+
+<div class="produto">
+<img src="IMAGENS/Club De Nuit Intense Man.jpg">
+<h4>Club De Nuit Intense Man</h4>
+<p>Fresco, amadeirado e extremamente marcante.</p>
+<a href="https://wa.me/5519988730837">Comprar</a>
+</div>
+
+<div class="produto">
+<img src="IMAGENS/JP.jpg">
+<h4>Jean Paul Gaultier</h4>
+<p>Doce sensual com baunilha e lavanda.</p>
+<a href="https://wa.me/5519988730837">Comprar</a>
+</div>
+
+</div>
+</section>
+
+<footer>
+© 2025 • Mulher Cheirosa Perfumes  
+<br>
+Instagram: @mulhercheirosaperfumes • WhatsApp:5519988730837
+</footer>
+
+</body>
+</html>
